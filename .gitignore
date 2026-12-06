@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Power BI temporary files
+*.pbix.autosave
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Dataset files — do not publish until licensing is verified
+data/raw/*
+data/processed/*
+
+# Python generated temporary files
+*.log
+reports/insights/track_audio_cluster_assignments.csv

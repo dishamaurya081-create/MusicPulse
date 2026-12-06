@@ -1,0 +1,41 @@
+{
+    "input_file": "C:\\Users\\disha\\Desktop\\MusicPulse\\data\\raw\\spotify_2015_2025_85k.csv",
+    "original_rows": 85000,
+    "actions": {
+        "duplicate_tracks_removed": 0,
+        "missing_track_names_filled": 21,
+        "missing_album_names_filled": 46,
+        "invalid_date_rows_removed": 0,
+        "invalid_numeric_values_set_to_missing": {
+            "duration_ms": 0,
+            "popularity": 0,
+            "danceability": 0,
+            "energy": 0,
+            "key": 0,
+            "loudness": 0,
+            "mode": 0,
+            "instrumentalness": 0,
+            "tempo": 0,
+            "stream_count": 0,
+            "explicit": 0
+        }
+    },
+    "warnings": [
+        "Dataset provenance has not been independently verified. Do not present stream counts as verified Spotify statistics."
+    ],
+    "popularity_outlier_analysis": {
+        "detected": 1806,
+        "removed": 0,
+        "method": "IQR"
+    },
+    "stream_count_outliers": {
+        "iqr_upper_bound": 21000.0,
+        "detected": 14160,
+        "removed": 0
+    },
+    "final_rows": 85000,
+    "final_columns": 22,
+    "rows_removed_total": 0,
+    "remaining_missing_values": {},
+    "output_file": "C:\\Users\\disha\\Desktop\\MusicPulse\\data\\processed\\musicpulse_tracks_cleaned.csv"
+}

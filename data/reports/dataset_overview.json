@@ -1,0 +1,19 @@
+{
+    "project": "MusicPulse",
+    "dataset": "spotify_2015_2025_85k.csv",
+    "total_records": 85000,
+    "total_columns": 19,
+    "missing_required_columns": [],
+    "duplicate_rows": 0,
+    "duplicate_track_ids": 0,
+    "invalid_release_dates": 0,
+    "unique_artists": 62391,
+    "unique_genres": 12,
+    "unique_countries": 10,
+    "minimum_release_date": "2015-01-01",
+    "maximum_release_date": "2025-12-31",
+    "round_number_stream_count_percentage": 100.0,
+    "quality_flags": [
+        "High concentration of stream counts on multiples of 1000; investigate provenance"
+    ]
+}

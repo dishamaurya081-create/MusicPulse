@@ -1,0 +1,10 @@
+{
+    "total_tracks_analyzed": 85000,
+    "unique_artists": 62391,
+    "unique_genres": 12,
+    "unique_countries": 10,
+    "audio_clusters": 4,
+    "popularity_stream_correlation": 0.3575,
+    "log_popularity_stream_correlation": 0.7388,
+    "status": "SUCCESS"
+}

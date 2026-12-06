@@ -1,0 +1,57 @@
+{
+    "project": "MusicPulse",
+    "analysis_type": "Exploratory music streaming dataset analysis",
+    "dataset_note": "Dataset provenance has not been independently verified. Results describe this supplied dataset and must not be presented as verified Spotify industry statistics.",
+    "dataset": {
+        "total_tracks": 85000,
+        "unique_artists": 62391,
+        "unique_genres": 12,
+        "unique_countries": 10,
+        "first_release_date": "2015-01-01T00:00:00",
+        "last_release_date": "2025-12-31T00:00:00"
+    },
+    "top_performers": {
+        "top_artist_by_streams": {
+            "artist": "Anthony Walker",
+            "total_streams": 40008000.0,
+            "total_tracks": 5
+        },
+        "top_genre_by_streams": {
+            "genre": "Hip-Hop",
+            "total_streams": 1906762000.0,
+            "total_tracks": 7160
+        },
+        "top_country_by_streams": {
+            "country": "Japan",
+            "total_streams": 2012958000.0,
+            "total_tracks": 8582
+        }
+    },
+    "yearly_analysis": {
+        "year_with_most_releases": 2015,
+        "maximum_releases": 7940
+    },
+    "correlations": {
+        "popularity_vs_stream_count": 0.3575,
+        "popularity_vs_log_stream_count": 0.7388,
+        "strongest_popularity_correlations": {
+            "log_stream_count": 0.7388,
+            "stream_count": 0.3575,
+            "loudness": 0.0033,
+            "danceability": 0.0032,
+            "tempo": -0.0028
+        }
+    },
+    "quality_observations": {
+        "popularity_outlier_count": 1806,
+        "audio_clusters_created": 4,
+        "clustering_feature_names": [
+            "danceability",
+            "energy",
+            "instrumentalness",
+            "tempo",
+            "loudness",
+            "duration_ms"
+        ]
+    }
+}

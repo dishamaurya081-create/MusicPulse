@@ -1,0 +1,105 @@
+{
+    "dataset": "C:\\Users\\disha\\Desktop\\MusicPulse\\data\\processed\\musicpulse_tracks_cleaned.csv",
+    "rows": 85000,
+    "columns": 22,
+    "checks_passed": 18,
+    "checks_failed": 0,
+    "overall_status": "PASS",
+    "results": [
+        {
+            "check": "Required columns",
+            "status": "PASS",
+            "details": "Missing columns: []"
+        },
+        {
+            "check": "Unique track IDs",
+            "status": "PASS",
+            "details": "Duplicate IDs: 0"
+        },
+        {
+            "check": "No exact duplicate rows",
+            "status": "PASS",
+            "details": "Duplicate rows: 0"
+        },
+        {
+            "check": "Valid release dates",
+            "status": "PASS",
+            "details": "Missing or invalid dates: 0"
+        },
+        {
+            "check": "Release year consistency",
+            "status": "PASS",
+            "details": "Mismatched release years: 0"
+        },
+        {
+            "check": "Track and artist names present",
+            "status": "PASS",
+            "details": "Missing values across both fields: 0"
+        },
+        {
+            "check": "Popularity range",
+            "status": "PASS",
+            "details": "Invalid popularity values: 0"
+        },
+        {
+            "check": "danceability valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "energy valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "instrumentalness valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "tempo valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "duration_ms valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "key valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "mode valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "explicit valid range",
+            "status": "PASS",
+            "details": "Invalid values: 0"
+        },
+        {
+            "check": "Stream counts are non-negative",
+            "status": "PASS",
+            "details": "Invalid stream counts: 0"
+        },
+        {
+            "check": "Expected dataset row count",
+            "status": "PASS",
+            "details": "Expected: 85000; actual: 85000"
+        },
+        {
+            "check": "Stream outliers retained",
+            "status": "PASS",
+            "details": "Detected and retained: 14160"
+        }
+    ],
+    "stream_outlier_analysis": {
+        "iqr_upper_bound": 21000.0,
+        "outliers_retained": 14160
+    },
+    "provenance_warning": "Dataset provenance has not been independently verified. Do not present stream counts as verified Spotify statistics."
+}
